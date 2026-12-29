@@ -1,0 +1,10 @@
+id,plant_id,species,prediction,confidence,status,image_path,gradcam_path,timestamp,health_state,observation_number,hours_since_previous
+1,PLANT-001,Potato,Potato___Early_blight,53.16,Disease Detected,,,2026-10-05 20:59:09.595905,Diseased,1,0.0
+2,PLANT-001,Potato,Potato___Early_blight,70.12,Disease Detected,,,2026-10-05 21:05:52.307107,Diseased,2,0.11186422277777779
+4,PLANT-001,Potato,Potato___Early_blight,33.01,Disease Detected,,,2026-10-07 10:43:08.253476,Diseased,3,37.62109621361112
+5,PLANT-001,Potato,Potato___Early_blight,33.01,Disease Detected,,,2026-10-07 10:54:41.086001,Diseased,4,0.19245347916666666
+6,PLANT-001,Tomato,Tomato_Late_blight,37.31,Disease Detected,,,2026-10-07 12:47:49.197973,Diseased,5,1.8855866588888888
+7,PLANT-001,Potato,Potato___Early_blight,40.62,Disease Detected,,,2026-10-07 13:26:09.115299,Diseased,6,0.6388659238888889
+9,PLANT-001,Potato,Potato___Early_blight,45.78,Disease Detected,,,2026-10-07 15:18:28.557457,Diseased,7,1.872067266111111
+3,PLANT-002,Potato,Potato___Early_blight,31.7,Disease Detected,,,2026-10-05 21:06:12.896996,Diseased,1,0.0
+8,PLANT-005,Potato,Potato___Early_blight,32.97,Disease Detected,,,2026-10-07 14:23:14.668587,Diseased,1,0.0

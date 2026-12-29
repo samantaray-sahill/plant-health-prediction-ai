@@ -1,0 +1,34 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+dataset/raw/
+dataset/processed/
+
+*.h5
+*.keras
+*.npy
+
+.env
+
+.DS_Store
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+
+# Local SQLite DB & Env variants
+*.db
+*.sqlite
+*.sqlite3
+.env.*
+backend/.env
+frontend/.env
+.venv/
+backend/.venv/
+backend/venv/
+.vscode/

@@ -1,0 +1,2 @@
+plant_id,species,input_start,input_end,target_obs,target_state
+TOM-REAL-001,Potato,1,4,5,Diseased

@@ -1,0 +1,5 @@
+plant_id,species,observation_number,timestamp,prediction,confidence,image_path
+TEST-001,Tomato,1,2026-10-01T10:00:00,Tomato_healthy,96.2,test1.jpg
+TEST-001,Tomato,2,2026-10-03T10:00:00,Tomato_healthy,94.8,test2.jpg
+TEST-001,Tomato,3,2026-10-05T10:00:00,Tomato_Early_blight,81.5,test3.jpg
+TEST-001,Tomato,4,2026-10-07T10:00:00,Tomato_Early_blight,91.7,test4.jpg

@@ -1,0 +1,11 @@
+plant_id,species,collection_date,observation_number,prediction,health_state,confidence,image_path,notes
+TOM-REAL-001,Potato,2026-10-08 00:45:52,1,Potato___Early_blight,Diseased,35.31,,
+TOM-REAL-001,Pepper,2026-10-08 00:55:22,2,Pepper__bell___healthy,Healthy,51.34,,
+TOM-REAL-001,Potato,2026-10-08 01:00:52,3,Potato___Early_blight,Diseased,77.45,,
+TOM-REAL-001,Potato,2026-10-08 01:01:06,4,Potato___Early_blight,Diseased,44.25,,
+TOM-REAL-001,Potato,2026-10-08 01:04:15,5,Potato___Early_blight,Diseased,66.0,,
+TOM-REAL-002,Potato,2026-10-08 00:55:48,1,Potato___Early_blight,Diseased,54.12,,
+TOM-REAL-003,Potato,2026-10-08 00:56:04,1,Potato___Early_blight,Diseased,43.43,,
+TOM-REAL-004,Potato,2026-10-08 00:56:17,1,Potato___Early_blight,Diseased,33.57,,
+TOM-REAL-005,Potato,2026-10-08 00:56:32,1,Potato___Early_blight,Diseased,79.04,,
+TOM-REAL-006,Potato,2026-10-08 00:57:33,1,Potato___Early_blight,Diseased,36.35,,
